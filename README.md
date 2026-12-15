@@ -8,3 +8,17 @@ E-commerce businesses generate large volumes of transactional data across custom
 
 The objective of this project was to answer key business questions such as:
 
+- Which products generate the most sales?
+- How are sales performing over time?
+- Which sellers contribute most to business performance?
+- Are delivery delays affecting customer satisfaction?
+- Why are customers not making repeat purchases?
+- Where can the business improve its performance?
+
+  # Dataset
+  This project uses the Brazilian E-Commerce Public Dataset by Olist.
+  The dataset contains approximately 100,000 orders from a Brazilian e-commerce marketplace between 2016 and 2018.
+  ## Dataset Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+  
+

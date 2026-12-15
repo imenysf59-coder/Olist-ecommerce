@@ -18,7 +18,7 @@ The objective of this project was to answer key business questions such as:
   # Dataset
   This project uses the Brazilian E-Commerce Public Dataset by Olist.
   The dataset contains approximately 100,000 orders from a Brazilian e-commerce marketplace between 2016 and 2018.
-  ## Dataset Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+  Dataset Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
   
 

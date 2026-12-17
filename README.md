@@ -84,7 +84,7 @@ The Power BI report consists of four interactive pages, each focusing on a diffe
 ### 1. Executive Overview
 Provides a high-level view of business performance through key metrics, sales trends, product categories, geographical distribution and payment analysis.
 
-![Executive Overview](dashboards/images/executive_overview.png)
+![Executive Overview](images/Overview.PNG)
 
 ### 2. Products & Sellers Performance
 Analyses product category performance and seller contributions, comparing sales, order volumes, delivery reliability and customer satisfaction.
